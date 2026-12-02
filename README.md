@@ -21,7 +21,7 @@ These are the orders as read by PaisaTools editors, not an official publication.
 
 ## Licence
 
-Proposed: Creative Commons Attribution 4.0 (CC BY 4.0), attribution required.
+Our CSVs and tables in this repository are licensed under Creative Commons Attribution 4.0 (CC BY 4.0), attribution required: https://creativecommons.org/licenses/by/4.0/ (full text in [LICENSE](LICENSE)). Reuse means credit to PaisaTools and, where practicable, a link to https://paisatools.co.in.
 
 Cite as: PaisaTools, Open pay data (7th CPC), https://paisatools.co.in, accessed <date>
 
