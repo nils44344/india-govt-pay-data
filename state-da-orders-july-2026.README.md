@@ -28,14 +28,13 @@ Data as of 23 November 2026 (every order downloaded from the government's own we
 | `source_date` | Date the order was downloaded and read (2026-11-23) | - |
 | `read_method` | How the order was read: PDF text layer, or by eye where the PDF is a scan | - |
 | `label` | Label of the row's figures (methodology: https://paisatools.co.in/research/methodology) | - |
-| `facts_rows` | Row ids in our facts file for this order | - |
+| `facts_rows` | Internal row ids for this order | - |
 
 ## How it was made
 
-1. For each government, the finance department order raising DA from 1 July 2026 was found and downloaded from the official website on 23 November 2026 (six of the orders were also read on 22 November; the files were byte-identical).
+1. For each government, the finance department order raising DA from 1 July 2026 was read on the official website on 23 November 2026.
 2. Order number, date, rate, payment month and arrear paragraph were read from the order itself.
-3. `scripts/research/state-da-orders-july-2026.mjs` computes the day counts by date arithmetic and writes this CSV; it stops if any computed count differs from our facts file.
-4. A separate AI agent, given the source links and the formulas but not our findings, recomputed the day counts, the median and the range on 23 November 2026: all agree.
+3. Day counts are plain date arithmetic.
 
 ## Not in this file
 

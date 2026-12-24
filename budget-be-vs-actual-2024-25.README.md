@@ -32,7 +32,7 @@ All Ministry of Finance, Budget Division, downloaded from indiabudget.gov.in on 
 
 ## Checks
 
-The 102 demand totals add up exactly to the printed Grand Total in each document; Revenue + Capital = Total for every demand; the BE printed in February 2025 equals the BE printed in July 2024 for every demand. A separate AI agent recomputed the totals, the share spent, the gap, the count of 85 demands with a BE of Rs 1,000 crore or more (56 below BE) and the largest gap on 23 November 2026: all agree.
+The 102 demand totals add up exactly to the printed Grand Total in each document; Revenue + Capital = Total for every demand; the BE printed in February 2025 equals the BE printed in July 2024 for every demand.
 
 ## Limits
 
